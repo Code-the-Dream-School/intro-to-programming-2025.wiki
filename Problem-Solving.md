@@ -1,3 +1,5 @@
+### The following is an excerpt from The Odin Project's Problem Solving page.  We've extracted the parts from that content that you need.  Please read the following content...
+
 ### Introduction
 Before we start digging into some pretty nifty JavaScript, we need to begin talking about *problem solving*: the most important skill a developer needs.
 
