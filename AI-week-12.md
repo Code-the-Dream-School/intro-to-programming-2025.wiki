@@ -1,1 +1,2 @@
-...
+async and promises - By the end of this assignment, you should have a form in your HTML document with name, email, message fields and a submit button as well as a messages section. The code you wrote in your index.js should handle the inputs the user enters into the form and display that information as a name you can click on to email the user and their message with a remove button to remove their message entirely. If you attempted stretch goals, you should also have a hidden Messages section unless there is a message and/or each message should have an edit button.
+
