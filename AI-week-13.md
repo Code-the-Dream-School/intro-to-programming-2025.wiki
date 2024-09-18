@@ -1,1 +1,3 @@
-...
+Portfolio - By the end of this assignment, you should have a working API fetch to your GitHub account and be able to see a list of your repository names in the Projects section of your portfolio. Were there to be a server error during the API fetch, your site would return an error message.
+
+Open API - By the end of this assignment, you should have started on your Open API Project (create a repository, built your basics, and wrote the code for your API fetch to test what response you get back. You should also see your Open API Project listed on your portfolio by the end of this part of the assignment
