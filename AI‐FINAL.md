@@ -42,7 +42,7 @@ On the `index.css` file:
 2. At least two media queries, each media query should handle 2 property changes to at least 3 HTML elements.
 3. As a stretch goal (optional): Navigation menu element set as sticky/fixed element that stays in place when user scrolls down.
 4. As a stretch goal (optional): Navigation menu converted to a hamburger menu on smaller devices via media queries.
-5. Experience section list should be styled in grid or flexbox layout.
+5. `Experience` section list should be styled in grid or flexbox layout.
 6. `Skills`section list should be styled in a grid or flexbox layout.
 7. `Projects` section list should be styled like cards or use flexbox/grid layout.
 8. `Messages` section list should be styled in a grid or flexbox layout.
