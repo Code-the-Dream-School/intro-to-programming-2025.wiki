@@ -1,1 +1,0 @@
-JS Basics and Functions (we combined weeks 1 and 2 assignments - these are replit assignments)
