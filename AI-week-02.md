@@ -1,1 +1,0 @@
-Was week 3 JS Loops and Arrays - replit assignment still.  Replit changed rules, we had to put loops and arrays and objects assignments in one repl and they do first hald this week, second half next week.
