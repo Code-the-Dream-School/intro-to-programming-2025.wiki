@@ -1,1 +1,2 @@
-git basics - By this point, you should have a local folder on your machine that has a README.md and index.html file, and your lesson-5 branch of your GitHub repository should also have your README.md and index.html files.
+1. README.md file should have your name.
+2. Create a new file in your project directory (same level as your README.md file) and title it `index.html`. For this lesson, index.html having any content or not is totally optional. This instruction will be met with just the file creation.
