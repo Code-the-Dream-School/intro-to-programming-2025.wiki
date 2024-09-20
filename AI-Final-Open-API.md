@@ -1,1 +1,0 @@
-Just need a concise prompt on Open API Project requirements
